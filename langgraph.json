@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "stock_pattern_agent": "./src/stock_pattern_agent/studio.py:graph"
+  },
+  "env": ".env"
+}
